@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+}
+
+main {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    box-sizing: border-box;
+    padding-top: 3%;
+}
+
+main .calculator {
+    width: 30%;
+    height: 85%;
+    margin: auto;
+    background-color: #394764;
+    color: white;
+    padding: 25px;
+    border-radius: 50px;
+}
+
+.screen {
+    background-color: #182033;
+    height: 25%;
+    width: 100%;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.output {
+    padding: 15px;
+    display: block;
+    align-items: center;
+    justify-content: flex-end;
+    width: 85%;
+    font-size: 32px;
+    font-weight: 700;
+    word-wrap: break-word;
+    white-space: normal;
+}
+
+.buttons {
+    background-color: #182033;
+    height: calc(75% - 18px);
+    width: 100%;
+    border-radius: 30px;
+    margin-top: 15px;
+}
+
+.allButtons {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    justify-items: center;
+    align-items: center;
+    gap: 1%;
+    padding: 5%;
+    height: 90%;
+}
+
+.allButtons>button {
+    width: 70%;
+    height: 70%;
+    padding: 10%;
+    background-color: #eae3db;
+    outline: none;
+    border: none;
+    border-radius: 8px;
+    color: #182033;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+button.greyButton {
+    background-color: #637198;
+    color: white;
+}
+
+button.redButton {
+    background-color: #d13f30;
+    color: white;
+}
+
+@media (max-width: 920px) {
+    main .calculator {
+        width: 40%;
+    }
+}
+
+@media (max-width: 768px) {
+    main .calculator {
+        width: 50%;
+    }
+}
+
+@media (max-width: 576px) {
+    main .calculator {
+        width: 60%;
+    }
+}
+
+@media (max-width: 420px) {
+    main .calculator {
+        width: 70%;
+    }
+}
+
+@media (max-width: 360px) {
+    main .calculator {
+        width: 80%;
+    }
+}
+
+@media (max-width: 360px) {
+    main .calculator {
+        width: 85%;
+    }
+}
